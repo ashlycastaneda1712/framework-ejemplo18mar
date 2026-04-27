@@ -1,0 +1,18 @@
+.bgrojo{
+    background-color: red;
+}
+.fwhite{
+    color: white;
+}
+.fblue{
+    color: blue;
+}
+.border1{
+    border: 1px solid black;
+}
+.border5{
+    border: 5px solid black;
+}
+.p15{
+    padding: 15px;
+}
